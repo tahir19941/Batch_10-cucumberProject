@@ -1,0 +1,211 @@
+<dependency>
+      <groupId>org.seleniumhq.selenium</groupId>
+      <artifactId>selenium-java</artifactId>
+      <version>4.34.0</version>
+    </dependency>
+
+    the purpose of using this dependency to interect with
+    the browser.
+
+
+<dependency>
+
+      <groupId>io.github.bonigarcia</groupId>
+      <artifactId>webdrivermanager</artifactId>
+      <version>5.7.0</version>
+    </dependency>
+
+    we use this dependency to use current version of the
+    browser.
+
+
+    <dependency>
+          <groupId>org.testng</groupId>
+          <artifactId>testng</artifactId>
+          <version>7.11.0</version>
+          <scope>test</scope>
+        </dependency>
+
+        we use this dependency to organize test and
+        validate the features.
+
+        For organizing - we use different annotations
+        like @test, @before class, @after class and
+        @before method ...and priority depends on methods,
+        peralal testing,  group testing
+        for validation - Assert.assertEquals
+
+
+
+    <dependency>
+          <groupId>io.cucumber</groupId>
+          <artifactId>cucumber-java</artifactId>
+          <version>7.21.0</version>
+        </dependency>
+
+        we use for behaviour driven development. we express our
+        behaivour using Gherkin that is readable for everyone
+        and for development of that behaviour we use
+        cucumber-java. we connect our code with the features/
+        test case using cucumber java dependency.
+
+
+
+        <dependency>
+              <groupId>io.cucumber</groupId>
+              <artifactId>cucumber-testng</artifactId>
+              <version>7.21.0</version>
+            </dependency>
+
+            we use this to execute the test
+
+            <dependency>
+            <groupId>org.apache.poi</groupId>
+            <artifactId>poi</artifactId>
+            <version>4.1.2</version>
+            </dependency>
+
+        we use it for excel language
+
+
+        <dependency>
+        <groupId>com.mysql</groupId>
+        <artifactId>mysql-connector-j</artifactId>
+        <version>9.4.0</version>
+        </dependency>
+
+        we use it for connecting with database
+
+
+
+
+        how many types of waits in selenium?
+    1. implicit wait- it is global wait
+      this will wait a particular time before throwing
+      an exception. this is global wait.
+
+    2.Explicit wait- on a particular element
+      a. WebDriverWait- we only use this one
+      this wait on particular time before throwing an
+      exception on an element.
+      b. Fluent wait
+
+    3. Thread.sleep(). -- (java)
+
+
+    how did you locate elements?
+    by using-
+
+    1. name
+    2.id
+    3. class
+    4.linkedText-- we use linkText when the tag starts with
+    <a> -- anchor tag.
+
+   5.partial linkedText-- we use linkText when the tag starts with
+    <a> -- anchor tag.
+   6. x path
+   7. css selector
+
+    when use X path?
+
+  when the element does not have attribute like
+  name or id then we use x path.
+
+  how many types of x-path?
+  there are two types
+  1. absolute X path
+  starts with root node (from the very begining) that mean
+  starts with /-- single
+
+  2. relative x path
+ Strats from anywhere in the DOM starts with //- dobule slash.
+
+ which type of x path have you used?
+
+ I have used relative X path.
+
+ how to use relative x path?
+ // tagname [@ attribute/ locator ='value']
+
+ when there is no name or Id how do we use-xpath?
+
+ 1. text () === /tagname[text() ='value']
+ 2.cntains (text()) === //tagname [contains(text(), 'value')]
+ 3.parent- child === //div[@id ='sticklynavbar']/div/div/nav/div[3]/div/span
+ 4. following siblings
+ 5. preeciding siblings
+
+
+do You have any automation experience?
+
+  Yes I do.I have 4 years of experience for ui and api
+   I have used selenium with java for UI automation.
+  I have used cucumber framework
+  I used gherkin language for writing my test
+  scenarios and step defination for inplementing the
+  test cases I have used TestNG for assertion for validation.
+   I have also used RestAssured for API.
+
+Have used any code storage tool or version control tool?
+
+  Yes I have used Git as a version control tool where I have made master and feature branches
+  and we push and store code in github,
+
+Git-- making version
+GitHub-- storage.
+
+
+difference between driver.findElement
+vs driver.findElements?
+
+we use driver.findElement when there is a unique element
+we use driver.findElements when we find multiple elements
+in one XPath that time we keep all the elements into
+List of WebElements.
+to identify a particular element, we use index from
+the list.
+
+
+how have you used oops concept in your framework?
+
+
+Explain your automation framework?
+
+
+
+Explain your Automation Framework?
+
+I have worked in a hybrid framework which is a combination of BDD cucumber and POM.
+It was a maven project and we have a pom.xml file to keep all the dependencies, configurations, Plugins for the project.
+As automation tool we used selenium with Java. I have used selenium version-4.
+It's an open source tool.
+
+In the pom.xml files we keep many third party dependencies like
+Selenium,
+webdriverManager,
+TestNG,
+Junit,
+Cucucmber,
+cucumber adaptor,
+apache POI,
+mysql for database connection,
+extentreport for reporting and many more.
+
+our framework has differents kind of layer:
+
+configuration layer:
+1.we do have a base class where we initiate browsers and Url's
+2.also common utility class to keep some common functions/methods like
+screenshots.
+3.WebDriverWait,JavaScriptExecutor.
+we also keep some sensitive data in the env.properties file.
+
+
+
+how to run failed test case?
+
+ using testNG--- test output folder using  testNg
+ failed xml file which is auto genareted by testNG
+ which keep all failed test cases
+ and we can run it the failed test cases from there.
